@@ -2,6 +2,16 @@
 
 Projeto front-end simples que consome a API de Localidades do IBGE e exibe a lista de estados brasileiros na tela quando o usuário clica em um botão.
 
+## Deploy
+
+A aplicação está publicada na Vercel e pode ser acessada aqui:
+
+**🔗 [api-ibge-javascript.vercel.app](https://api-ibge-javascript.vercel.app/)**
+
+[![Deploy com Vercel](https://img.shields.io/badge/Vercel-Deploy-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://crud-javascript-tau.vercel.app/)
+
+---
+
 ## Visão geral
 
 - Ao abrir a página, o usuário vê um título e um botão.
