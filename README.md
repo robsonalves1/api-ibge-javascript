@@ -8,7 +8,7 @@ A aplicação está publicada na Vercel e pode ser acessada aqui:
 
 **🔗 [api-ibge-javascript.vercel.app](https://api-ibge-javascript.vercel.app/)**
 
-[![Deploy com Vercel](https://img.shields.io/badge/Vercel-Deploy-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://crud-javascript-tau.vercel.app/)
+[![Deploy com Vercel](https://img.shields.io/badge/Vercel-Deploy-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://api-ibge-javascript.vercel.app/)
 
 ---
 
